@@ -1,0 +1,22 @@
+# Environment secrets
+.env
+.env.local
+
+# Maven / Java build artifacts
+target/
+*.war
+*.jar
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
